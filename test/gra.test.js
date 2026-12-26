@@ -162,6 +162,25 @@ test('baza pytań jest kompletna i bez powtórek', () => {
   assert.equal(new Set(PYTANIA.map((q) => q.p)).size, PYTANIA.length);
 });
 
+test('pula: w każdej dwudziestce 1 pytanie muzyczne, 2 graficzne i 17 zwykłych', () => {
+  const { ulozPule } = require('../src/js/pula.js');
+  const media = [
+    ...Array.from({ length: 5 }, (_, i) => ({ typ: 'muzyka', plik: 'm' + i, p: 'Co to?', o: 'x' })),
+    ...Array.from({ length: 9 }, (_, i) => ({ typ: 'obraz', plik: 'g' + i, p: 'Co to?', o: 'x' })),
+  ];
+  const pula = ulozPule([...PYTANIA, ...media], ['m0', PYTANIA[0].p]);
+  for (let i = 0; i + 20 <= pula.length; i += 20) {
+    const typy = pula.slice(i, i + 20).map((q) => q.typ);
+    assert.equal(typy.filter((t) => t === 'muzyka').length, 1);
+    assert.equal(typy.filter((t) => t === 'obraz').length, 2);
+  }
+  assert.equal(pula.filter((q) => !q.typ).length, PYTANIA.length);
+  // Użyte wracają dopiero po wszystkich nowych.
+  assert.equal(pula.filter((q) => q.typ === 'muzyka')[4].plik, 'm0');
+  assert.ok(pula.slice(-20).includes(PYTANIA[0]));
+  assert.equal(ulozPule(PYTANIA).length, PYTANIA.length);
+});
+
 test('index.html jest aktualny i nie potrzebuje innych plików', () => {
   const html = require('node:fs').readFileSync(require('node:path').join(__dirname, '../index.html'), 'utf8');
   assert.equal(html, require('../zbuduj.js')(), 'uruchom: node zbuduj.js');

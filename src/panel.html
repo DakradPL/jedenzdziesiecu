@@ -32,7 +32,8 @@
     <label for="zrodlo">Pytania</label>
     <select id="zrodlo"><option value="wbudowane">Wbudowane</option><option value="razem">Wbudowane i własne</option><option value="wlasne">Tylko własne</option></select>
     <p class="pomoc" id="ile-pytan"></p>
-    <div class="rzad"><button id="edytuj-wlasne" type="button">Własne pytania</button><button id="zeruj-uzyte" type="button">Wyzeruj użyte</button></div>
+    <div class="rzad"><button id="edytuj-wlasne" type="button">Własne pytania</button><button id="zeruj-uzyte" type="button">Wyzeruj użyte</button><button id="pokaz-zrodla" type="button">Źródła mediów</button></div>
+    <label class="ptaszek"><input id="media" type="checkbox" checked> Pytania muzyczne (5%) i graficzne (10%)</label>
     <label class="ptaszek"><input id="dzwieki" type="checkbox" checked> Dźwięki</label>
     <p id="blad" class="blad" role="alert"></p>
     <button id="start" type="button" class="glowny">Rozpocznij grę</button>
@@ -46,6 +47,7 @@
     <div id="karta" hidden>
       <p id="kategoria"></p>
       <p id="tresc"></p>
+      <img id="podglad" alt="Zdjęcie widoczne na tablicy" hidden>
       <p id="odpowiedz"></p>
     </div>
     <p id="wskazowka"></p>
@@ -70,6 +72,13 @@
   <div class="rzad"><label class="plik">Wczytaj z pliku .txt<input id="plik" type="file" accept=".txt,.csv,text/plain"></label><button id="zapisz-wlasne" type="button" class="glowny">Zapisz</button><button id="anuluj-wlasne" type="button">Anuluj</button></div>
 </dialog>
 
+<dialog id="okno-zrodel">
+  <h2>Źródła zdjęć i nagrań</h2>
+  <p>Ta lista zdradza odpowiedzi. Zdjęcia pochodzą z Wikimedia Commons i zostały zmniejszone. Melodie zagrał syntezator.</p>
+  <ul id="lista-zrodel"></ul>
+  <button id="zamknij-zrodla" type="button">Zamknij</button>
+</dialog>
+
 <dialog id="okno-nowej">
   <h2>Zakończyć tę grę?</h2>
   <p>Wrócisz do ustawień, a bieżący wynik przepadnie.</p>
@@ -78,6 +87,9 @@
 
 <script src="js/gra.js"></script>
 <script src="js/pytania.js"></script>
+<script src="js/pytania-medialne.js"></script>
+<script src="js/pula.js"></script>
+<script src="js/muzyka.js"></script>
 <script src="js/dzwieki.js"></script>
 <script src="js/panel.js"></script>
 </body>

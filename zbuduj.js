@@ -10,6 +10,20 @@ const path = require('node:path');
 const src = path.join(__dirname, 'src');
 const czytaj = (p) => fs.readFileSync(path.join(src, p), 'utf8');
 
+// Moduł z pytaniami medialnymi powstaje ze spisu i plików w src/media.
+function mediaJs() {
+  const spis = JSON.parse(czytaj('media/spis.json'));
+  const media = {};
+  for (const m of spis) {
+    const dane = fs.readFileSync(path.join(src, 'media', m.plik)).toString('base64');
+    media[m.plik] = { dane: `data:${m.typ === 'obraz' ? 'image/jpeg' : 'audio/mpeg'};base64,${dane}`, zrodlo: m.zrodlo };
+  }
+  const pytania = spis.map(({ typ, plik, p, o }) => ({
+    k: typ === 'obraz' ? 'Pytanie graficzne' : 'Pytanie muzyczne', p, o, typ, plik,
+  }));
+  return `window.MEDIA = ${JSON.stringify(media)};\nwindow.PYTANIA_MEDIALNE = ${JSON.stringify(pytania)};`;
+}
+
 function css(plik) {
   return czytaj(plik).replace(/url\(\.\.\/(fonts\/[^)]+)\)/g, (_, font) => {
     const dane = fs.readFileSync(path.join(src, font)).toString('base64');
@@ -20,7 +34,7 @@ function css(plik) {
 function strona(plik) {
   return czytaj(plik)
     .replace(/<link rel="stylesheet" href="([^"]+)">/g, (_, p) => `<style>${css(p)}</style>`)
-    .replace(/<script src="([^"]+)"><\/script>/g, (_, p) => `<script>${czytaj(p)}</script>`)
+    .replace(/<script src="([^"]+)"><\/script>/g, (_, p) => `<script>${p === 'js/pytania-medialne.js' ? mediaJs() : czytaj(p)}</script>`)
     .replace(/^[\s\S]*?(<title>)/, '$1') // początek dokumentu jest już w pliku wynikowym
     .replace(/<\/body>\s*<\/html>\s*$/, '');
 }
