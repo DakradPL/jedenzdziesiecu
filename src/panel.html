@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Prowadzący – Jeden z dziesięciu</title>
+<link rel="stylesheet" href="css/wspolne.css">
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body>
+<header>
+  <h1>Jeden z dziesięciu</h1>
+  <span id="stan-tablicy" role="status"></span>
+  <button id="otworz-tablice" type="button" class="zolty">Otwórz tablicę</button>
+</header>
+
+<main id="ustawienia">
+  <section>
+    <h2>Zawodnicy</h2>
+    <p class="pomoc">Od 2 do 10 osób. Puste miejsca zostaną pominięte.</p>
+    <ol id="imiona"></ol>
+    <button id="losuj" type="button">Wylosuj miejsca</button>
+  </section>
+  <section>
+    <h2>Ustawienia</h2>
+    <label for="czas">Czas na odpowiedź</label>
+    <select id="czas"><option value="3">3 sekundy, jak w telewizji</option><option value="5">5 sekund</option><option value="10">10 sekund</option></select>
+    <label for="finalistow">Do finału wchodzi</label>
+    <select id="finalistow"><option value="3">3 zawodników</option><option value="2">2 zawodników</option></select>
+    <label for="pokazuj">Na tablicy widać</label>
+    <select id="pokazuj"><option value="nic">Bez pytań, prowadzący czyta na głos</option><option value="pytanie">Treść pytania</option><option value="pytanie-i-odpowiedz">Pytanie, a po ocenie także odpowiedź</option></select>
+    <label for="zrodlo">Pytania</label>
+    <select id="zrodlo"><option value="wbudowane">Wbudowane</option><option value="razem">Wbudowane i własne</option><option value="wlasne">Tylko własne</option></select>
+    <p class="pomoc" id="ile-pytan"></p>
+    <div class="rzad"><button id="edytuj-wlasne" type="button">Własne pytania</button><button id="zeruj-uzyte" type="button">Wyzeruj użyte</button></div>
+    <label class="ptaszek"><input id="dzwieki" type="checkbox" checked> Dźwięki</label>
+    <p id="blad" class="blad" role="alert"></p>
+    <button id="start" type="button" class="glowny">Rozpocznij grę</button>
+  </section>
+</main>
+
+<main id="gra" hidden>
+  <section id="scena">
+    <p id="gdzie"></p>
+    <h2 id="kto"></h2>
+    <div id="karta" hidden>
+      <p id="kategoria"></p>
+      <p id="tresc"></p>
+      <p id="odpowiedz"></p>
+    </div>
+    <p id="wskazowka"></p>
+    <div id="zegar-panelu" hidden><i></i></div>
+    <div id="akcje"></div>
+  </section>
+  <aside>
+    <table><thead><tr><th>Nr</th><th>Zawodnik</th><th>Szanse</th><th>Punkty</th></tr></thead><tbody id="lista"></tbody></table>
+    <div class="rzad">
+      <button id="cofnij" type="button">Cofnij <kbd>U</kbd></button>
+      <button id="popraw" type="button" aria-pressed="false">Popraw wynik</button>
+      <button id="nowa" type="button">Nowa gra</button>
+    </div>
+  </aside>
+</main>
+
+<dialog id="okno-wlasnych">
+  <h2>Własne pytania</h2>
+  <p>Jedno pytanie w linii, odpowiedź po znaku <b>|</b>. Linia z <b>#</b> na początku zaczyna kategorię.</p>
+  <textarea id="tekst-wlasnych" rows="12" spellcheck="false" aria-label="Własne pytania" placeholder="# Nasza paczka&#10;Kto spóźnił się na sylwestra? | Bartek"></textarea>
+  <p id="stan-wlasnych" class="pomoc"></p>
+  <div class="rzad"><label class="plik">Wczytaj z pliku .txt<input id="plik" type="file" accept=".txt,.csv,text/plain"></label><button id="zapisz-wlasne" type="button" class="glowny">Zapisz</button><button id="anuluj-wlasne" type="button">Anuluj</button></div>
+</dialog>
+
+<dialog id="okno-nowej">
+  <h2>Zakończyć tę grę?</h2>
+  <p>Wrócisz do ustawień, a bieżący wynik przepadnie.</p>
+  <div class="rzad"><button id="tak-nowa" type="button" class="glowny">Zakończ grę</button><button id="nie-nowa" type="button">Graj dalej</button></div>
+</dialog>
+
+<script src="js/gra.js"></script>
+<script src="js/pytania.js"></script>
+<script src="js/dzwieki.js"></script>
+<script src="js/panel.js"></script>
+</body>
+</html>

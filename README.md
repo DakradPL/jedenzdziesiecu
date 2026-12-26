@@ -2,12 +2,12 @@
 
 Domowa wersja teleturnieju dla 2–10 osób i prowadzącego. Prowadzący ma pytania i odpowiedzi na komputerze, a tablica z pulpitami, szansami i punktami działa w drugim oknie, na telewizorze.
 
-Gra działa w przeglądarce, bez instalacji i bez internetu.
+Cała gra to jeden plik, `index.html`. Działa w przeglądarce, bez instalacji i bez internetu.
 
 ## Jak zacząć
 
 1. Podłącz telewizor do komputera jako drugi ekran i wybierz tryb **rozszerzony** (w Windows: `Win` + `P`, „Rozszerz”). W trybie powielania zawodnicy zobaczą odpowiedzi.
-2. Otwórz `index.html` w Chrome lub Edge.
+2. Pobierz `index.html` i otwórz go w Chrome lub Edge.
 3. Kliknij **Otwórz tablicę**, przeciągnij nowe okno na telewizor i kliknij w nim **Pełny ekran**.
 4. Wpisz imiona i kliknij **Rozpocznij grę**.
 
@@ -44,10 +44,10 @@ W ustawieniach kliknij **Własne pytania** i wklej je lub wczytaj z pliku:
 Kto spóźnił się na sylwestra? | Bartek
 ```
 
-Wbudowana baza jest w `js/pytania.js`, w tym samym formacie.
+Wbudowana baza jest w `src/js/pytania.js`, w tym samym formacie.
 
 ## Dla programistów
 
-Reguły są w `js/gra.js`, niezależnie od ekranu. Testy: `node --test`.
+Źródła są w `src/`, a reguły w `src/js/gra.js`, niezależnie od ekranu. Po zmianach uruchom `node zbuduj.js`, który składa `index.html`. Testy: `node --test`.
 
-Projekt hobbystyczny, niezwiązany z TVP. Krój pisma Barlow na licencji SIL OFL (`fonts/OFL.txt`).
+Projekt hobbystyczny, niezwiązany z TVP. Krój pisma Barlow na licencji SIL OFL (`src/fonts/OFL.txt`).

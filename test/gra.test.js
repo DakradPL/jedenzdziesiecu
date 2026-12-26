@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const Gra = require('../js/gra.js');
-const PYTANIA = require('../js/pytania.js');
+const Gra = require('../src/js/gra.js');
+const PYTANIA = require('../src/js/pytania.js');
 
 const pula = Array.from({ length: 50 }, (_, i) => ({ k: 'K', p: 'P' + i, o: 'O' + i }));
 const nazwy = (n) => Array.from({ length: n }, (_, i) => 'Gracz ' + (i + 1));
@@ -160,4 +160,10 @@ test('baza pytań jest kompletna i bez powtórek', () => {
   assert.ok(PYTANIA.length >= 300, 'pytań: ' + PYTANIA.length);
   for (const q of PYTANIA) assert.ok(q.k && q.p && q.o, JSON.stringify(q));
   assert.equal(new Set(PYTANIA.map((q) => q.p)).size, PYTANIA.length);
+});
+
+test('index.html jest aktualny i nie potrzebuje innych plików', () => {
+  const html = require('node:fs').readFileSync(require('node:path').join(__dirname, '../index.html'), 'utf8');
+  assert.equal(html, require('../zbuduj.js')(), 'uruchom: node zbuduj.js');
+  assert.ok(!/(src|href)=\\"/.test(html));
 });

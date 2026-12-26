@@ -417,7 +417,7 @@
 
   el('otworz-tablice').addEventListener('click', () => {
     el('otworz-tablice').blur();
-    tablica = window.open('tablica.html', 'tablica-1z10', 'popup,width=1280,height=720');
+    tablica = window.open(window.ADRES_TABLICY || 'tablica.html', 'tablica-1z10', 'popup,width=1280,height=720');
     if (!tablica) el('stan-tablicy').textContent = 'Przeglądarka zablokowała okno. Zezwól na wyskakujące okna.';
   });
 
