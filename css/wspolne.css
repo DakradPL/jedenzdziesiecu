@@ -1,0 +1,13 @@
+@font-face{font-family:Barlow;font-weight:500;src:url(../fonts/barlow-latin-ext-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;src:url(../fonts/barlow-latin-500-normal.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Barlow;font-weight:700;src:url(../fonts/barlow-latin-ext-700-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:700;src:url(../fonts/barlow-latin-700-normal.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../fonts/barlow-condensed-latin-ext-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122}
+:root{
+  --kobalt:#1d3fd8;--kobalt-ciemny:#142ca3;--atrament:#0b1440;--zolty:#ffd62e;
+  --czerwony:#e8371a;--zielony:#0f9d58;--bialy:#fff;
+  --tekst:Barlow,"Segoe UI",Roboto,sans-serif;--tytul:"Barlow Condensed","Arial Narrow",sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}

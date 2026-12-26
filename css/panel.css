@@ -1,0 +1,60 @@
+body{margin:0;background:#fff;color:var(--atrament);font:500 17px/1.45 var(--tekst)}
+header{background:var(--kobalt);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:12px 24px}
+h1{font:700 30px/1.1 var(--tytul);margin:0 auto 0 0}
+h2{font:700 28px/1.1 var(--tytul);margin:0 0 12px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;max-width:1240px;margin:auto;padding:28px 24px}
+#gra{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+button,select,input,textarea,.plik{font:inherit;color:inherit}
+button,.plik{min-height:44px;padding:8px 16px;border:2px solid var(--atrament);background:#fff;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+button:hover,.plik:hover{background:#e9edff}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible,.plik:focus-within{outline:3px solid var(--kobalt);outline-offset:2px}
+header :focus-visible{outline-color:#fff}
+button.zolty{background:var(--zolty);border-color:var(--zolty);color:var(--atrament)}
+button.glowny{background:var(--kobalt);border-color:var(--kobalt);color:#fff}
+button.dobrze{background:var(--zielony);border-color:var(--zielony);color:#fff}
+button.zle{background:var(--czerwony);border-color:var(--czerwony);color:#fff}
+kbd{font:700 14px/1 var(--tekst);border:1.5px solid currentColor;border-radius:4px;padding:4px 7px}
+.pomoc{margin:0 0 12px;color:#4a5480}
+.rzad{display:flex;flex-wrap:wrap;gap:10px}
+.blad{color:#b3230b;font-weight:700;min-height:1.45em;margin:8px 0}
+#imiona{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px}
+#imiona li{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;font:700 24px var(--tytul)}
+#imiona input,select,textarea{width:100%;min-height:44px;padding:8px 12px;border:2px solid #8f9bd0;background:#fff;font:500 17px var(--tekst);border-radius:0}
+label{display:block;font-weight:700;margin:0 0 4px}
+select{margin-bottom:16px}
+.ptaszek{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:8px}
+.ptaszek input{width:22px;height:22px}
+#start{width:100%;min-height:60px;font-size:22px}
+#gdzie{margin:0;font-weight:700;color:var(--kobalt)}
+#kto{font-size:44px;margin:4px 0 16px}
+#karta{border:3px solid var(--atrament)}
+#karta p{margin:0;padding:0 24px}
+#karta #kategoria{padding-top:16px;color:#4a5480}
+#karta #tresc{font-size:32px;line-height:1.25;font-weight:700;padding-block:4px 22px}
+#karta #odpowiedz{background:var(--zolty);font-size:28px;font-weight:700;padding-block:12px}
+#wskazowka{font-size:19px;margin:16px 0}
+#zegar-panelu{height:14px;background:#dbe1fa;margin-bottom:16px}
+#zegar-panelu i{display:block;height:100%;background:var(--kobalt);transform-origin:left}
+#zegar-panelu.po-czasie{background:var(--czerwony)}
+#akcje{display:flex;flex-wrap:wrap;gap:12px}
+#akcje button{min-height:64px;font-size:21px;padding-inline:22px}
+#akcje button.boczny{min-height:44px;font-size:17px;align-self:center}
+table{width:100%;border-collapse:collapse;margin-bottom:20px}
+th{text-align:left;font-size:15px;color:#4a5480}
+td,th{padding:8px 6px;border-bottom:1px solid #cbd3f2}
+td{height:46px;overflow-wrap:anywhere}
+td:nth-child(n+3){white-space:nowrap}
+tr.teraz td{background:var(--zolty)}
+tr.odpadl{color:#7d86ad}
+tr.odpadl .osoba{text-decoration:line-through}
+.kropka{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--atrament);margin-right:4px;vertical-align:middle}
+.kropka.pali{background:var(--atrament)}
+.odpadl .kropka{border-color:#aab2d6}
+td button{min-height:36px;width:36px;padding:0;margin-left:4px}
+dialog{border:3px solid var(--atrament);padding:24px;width:min(680px,calc(100vw - 32px));color:inherit}
+dialog::backdrop{background:#0b1440b3}
+.plik{position:relative}
+.plik input{position:absolute;inset:0;opacity:0;cursor:pointer}
+textarea{font-size:16px;margin-bottom:8px;resize:vertical}
+@media(max-width:860px){main,#gra{grid-template-columns:minmax(0,1fr);gap:28px;padding:20px 16px}#kto{font-size:34px}#karta #tresc{font-size:26px}}
