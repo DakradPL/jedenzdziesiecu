@@ -19,7 +19,7 @@
     },
   };
 
-  let ustawienia = { imiona: [], czas: '3', finalistow: '3', pokazuj: 'nic', zrodlo: 'wbudowane', dzwieki: true, ...pamiec.czytaj('ustawienia', {}) };
+  let ustawienia = { imiona: [], czas: '3', finalistow: '3', pokazuj: 'nic', zrodlo: 'wbudowane', dzwieki: true, media: true, wyglad: {}, ...pamiec.czytaj('ustawienia', {}) };
   let wlasne = pamiec.czytaj('wlasne', '');
   let rozgrywka = pamiec.czytaj('rozgrywka', null); // { pula, stan, historia }
   let zegar = null;
@@ -30,33 +30,44 @@
 
   const graj = (nazwa) => { if (ustawienia.dzwieki) window.zagraj(nazwa); };
 
+  // ---- Muzyka ----
+  function wyslijPoziomy(poziomy) {
+    if (tablica && !tablica.closed) tablica.postMessage({ app: '1z10', typ: 'poziomy', poziomy }, '*');
+  }
+
+  function zatrzymajMuzyke() {
+    window.Muzyka.stop();
+    wyslijPoziomy(null);
+    odswiezOdtwarzacz();
+  }
+
+  function przelaczMuzyke() {
+    if (window.Muzyka.trwa()) { zatrzymajMuzyke(); return; }
+    zegar = null;
+    wyslijNaTablice();
+    window.Muzyka.start(window.MEDIA[rozgrywka.stan.pytanie.plik].dane, zatrzymajMuzyke)
+      .then(odswiezOdtwarzacz, () => { el('wskazowka').textContent = 'Nie udało się odtworzyć nagrania. Wybierz inne pytanie.'; });
+  }
+
+  function odswiezOdtwarzacz() {
+    const b = document.querySelector('#akcje .muzyka');
+    if (b) b.firstChild.textContent = window.Muzyka.trwa() ? 'Zatrzymaj' : 'Odtwórz fragment';
+  }
+
+  setInterval(() => { if (window.Muzyka.trwa()) wyslijPoziomy(window.Muzyka.poziomy()); }, 45);
+
   // ---- Pytania ----
   function wybranePytania() {
     const moje = window.czytajPytania(wlasne).pytania;
     if (ustawienia.zrodlo === 'wlasne') return moje;
-    return ustawienia.zrodlo === 'razem' ? [...moje, ...window.PYTANIA] : window.PYTANIA;
-  }
-
-  function tasuj(lista) {
-    const t = [...lista];
-    for (let i = t.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [t[i], t[j]] = [t[j], t[i]];
-    }
-    return t;
-  }
-
-  // Najpierw pytania, które jeszcze nie padły w poprzednich grach.
-  function ulozPule() {
-    const uzyte = new Set(pamiec.czytaj('uzyte', []));
-    const wszystkie = tasuj(wybranePytania());
-    return [...wszystkie.filter((q) => !uzyte.has(q.p)), ...wszystkie.filter((q) => uzyte.has(q.p))];
+    const zwykle = ustawienia.zrodlo === 'razem' ? [...moje, ...window.PYTANIA] : window.PYTANIA;
+    return ustawienia.media ? [...zwykle, ...window.PYTANIA_MEDIALNE] : zwykle;
   }
 
   function zapamietajUzyte() {
     const uzyte = new Set(pamiec.czytaj('uzyte', []));
     const { pula, stan } = rozgrywka;
-    pula.slice(0, stan.nastepnePytanie).forEach((q) => uzyte.add(q.p));
+    pula.slice(0, stan.nastepnePytanie).forEach((q) => uzyte.add(window.Pula.klucz(q)));
     pamiec.zapisz('uzyte', [...uzyte]);
   }
 
@@ -69,7 +80,24 @@
         etap: 'lobby', krok: 'wstep', doWyboru: [], zwyciezcy: [],
         gracze: czytajImiona().map((imie, i) => ({ id: i + 1, imie, szanse: 3, punkty: 0, wFinale: false })),
       };
-    tablica.postMessage({ app: '1z10', typ: 'widok', widok: { ...widok, zegar } }, '*');
+    const q = rozgrywka && rozgrywka.stan.pytanie;
+    const obraz = q && q.typ === 'obraz' ? window.MEDIA[q.plik].dane : null;
+    const gracze = widok.gracze.map((g) => ({ ...g, wyglad: wyglad(g.imie) }));
+    tablica.postMessage({ app: '1z10', typ: 'widok', widok: { ...widok, gracze, obraz, zegar } }, '*');
+  }
+
+  // Wygląd postaci: wybrany na tablicy albo stały dla danego imienia.
+  function wyglad(imie) {
+    if (imie in ustawienia.wyglad) return ustawienia.wyglad[imie];
+    return [...imie].reduce((h, z) => (h * 31 + z.codePointAt(0)) % 9973, 7);
+  }
+
+  function zmienWyglad(id) {
+    const imie = czytajImiona()[id - 1];
+    if (!imie) return;
+    ustawienia.wyglad[imie] = wyglad(imie) + 1;
+    pamiec.zapisz('ustawienia', ustawienia);
+    wyslijNaTablice();
   }
 
   function pokazStanTablicy() {
@@ -88,6 +116,7 @@
     ostatniZnakZycia = Date.now();
     if (nowa || e.data.typ === 'gotowa') wyslijNaTablice();
     if (e.data.typ === 'klik' && rozgrywka) wskazZawodnika(e.data.gracz);
+    if (e.data.typ === 'wyglad' && !rozgrywka) zmienWyglad(e.data.gracz);
     if (e.data.typ === 'klawisz') skrot(e.data.code);
     pokazStanTablicy();
   });
@@ -100,6 +129,7 @@
   }
 
   function wlaczCzas() {
+    if (window.Muzyka.trwa()) zatrzymajMuzyke();
     ustawZegar();
     wyslijNaTablice();
   }
@@ -137,6 +167,7 @@
     if (rozgrywka.historia.length > 60) rozgrywka.historia.shift();
     rozgrywka.stan = po;
     zegar = null;
+    if (window.Muzyka.trwa()) zatrzymajMuzyke();
     if (a.typ === 'zglos') {
       ustawZegar();
       graj('zgloszenie');
@@ -152,6 +183,7 @@
     if (!rozgrywka || !rozgrywka.historia.length) return;
     rozgrywka.stan = rozgrywka.historia.pop();
     zegar = null;
+    zatrzymajMuzyke();
     zapisz();
     rysuj();
   }
@@ -171,7 +203,7 @@
     el('blad').textContent = blad;
     if (blad) return;
     rozgrywka = {
-      pula: ulozPule(),
+      pula: window.Pula.ulozPule(pytania, pamiec.czytaj('uzyte', [])),
       stan: window.Gra.nowaGra(imiona, { finalistow: Number(ustawienia.finalistow) }),
       historia: [],
     };
@@ -186,19 +218,25 @@
     const imie = (id) => window.Gra.gracz(s, id).imie;
     const czas = { tekst: 'Start czasu', klawisz: 'Space', skrot: 'Spacja', rob: wlaczCzas };
     const inne = { tekst: 'Inne pytanie', klasa: 'boczny', rob: () => akcja({ typ: 'zmienPytanie' }) };
+    const muzyka = s.pytanie && s.pytanie.typ === 'muzyka' ? [{ tekst: 'Odtwórz fragment', klasa: 'glowny muzyka', klawisz: 'KeyM', skrot: 'M', rob: przelaczMuzyke }] : [];
     switch (s.krok) {
       case 'wstep':
         return [{ tekst: 'Zaczynamy', klasa: 'glowny', klawisz: 'Enter', skrot: 'Enter', rob: () => akcja({ typ: 'dalej' }) }];
       case 'wynik':
-        return [{ tekst: 'Dalej', klasa: 'glowny', klawisz: 'Enter', skrot: 'Enter', rob: () => akcja({ typ: 'dalej' }) }];
+        return [
+          { tekst: 'Dalej', klasa: 'glowny', klawisz: 'Enter', skrot: 'Enter', rob: () => akcja({ typ: 'dalej' }) },
+          ...muzyka.map((m) => ({ ...m, klasa: 'boczny muzyka' })),
+        ];
       case 'pytanie':
         return [
+          ...muzyka,
           { tekst: 'Dobrze', klasa: 'dobrze', klawisz: 'KeyT', skrot: 'T', rob: () => akcja({ typ: 'ocen', dobrze: true }) },
           { tekst: 'Źle', klasa: 'zle', klawisz: 'KeyN', skrot: 'N', rob: () => akcja({ typ: 'ocen', dobrze: false }) },
           czas, inne,
         ];
       case 'zgloszenie':
         return [
+          ...muzyka,
           ...s.gracze.filter((g) => g.wFinale).map((g, i) => ({
             tekst: g.imie, klasa: 'zolty', klawisz: PRZYCISKI_FINALISTOW[i], skrot: PRZYCISKI_FINALISTOW[i].slice(3),
             niedostepny: g.szanse === 0, rob: () => akcja({ typ: 'zglos', gracz: g.id }),
@@ -229,6 +267,7 @@
   function opis(s) {
     const imie = (id) => window.Gra.gracz(s, id).imie;
     const w = s.wynik;
+    const polecenie = s.pytanie && s.pytanie.typ === 'muzyka' ? 'Przeczytaj pytanie, odtwórz fragment i włącz czas.' : 'Przeczytaj pytanie i włącz czas.';
     switch (s.krok) {
       case 'wstep':
         return [NAZWY[s.etap], {
@@ -238,7 +277,7 @@
         }[s.etap]];
       case 'pytanie':
         return ['Odpowiada ' + imie(s.aktualny), s.naSiebie && s.etap === 'final'
-          ? 'Pytanie na siebie, za 20 punktów. Przeczytaj je i włącz czas.' : 'Przeczytaj pytanie i włącz czas.'];
+          ? 'Pytanie na siebie, za 20 punktów. ' + polecenie : polecenie];
       case 'zgloszenie':
         return ['Kto się zgłosi?', 'Zawodnicy zgłaszają się klawiszami na tej klawiaturze. Możesz też kliknąć imię.'];
       case 'wybor':
@@ -319,7 +358,11 @@
         el('tresc').textContent = s.pytanie.p;
         el('odpowiedz').textContent = s.pytanie.o;
       }
+      const obraz = s.pytanie && s.pytanie.typ === 'obraz';
+      el('podglad').hidden = !obraz;
+      if (obraz) el('podglad').src = window.MEDIA[s.pytanie.plik].dane;
       el('akcje').replaceChildren(...dostepneAkcje(s).map(przycisk));
+      odswiezOdtwarzacz();
       el('lista').replaceChildren(...s.gracze.map((g) => wiersz(s, g)));
       el('cofnij').disabled = !rozgrywka.historia.length;
       el('popraw').setAttribute('aria-pressed', String(poprawianie));
@@ -356,7 +399,7 @@
   function rysujUstawienia() {
     const ile = wybranePytania();
     const uzyte = new Set(pamiec.czytaj('uzyte', []));
-    const nowe = ile.filter((q) => !uzyte.has(q.p)).length;
+    const nowe = ile.filter((q) => !uzyte.has(window.Pula.klucz(q))).length;
     el('ile-pytan').textContent = 'W puli: ' + ile.length + ', jeszcze nieużytych: ' + nowe + '.';
     el('zeruj-uzyte').disabled = nowe === ile.length;
     document.querySelectorAll('#imiona input').forEach((pole, i) => {
@@ -367,6 +410,7 @@
   function doUstawien() {
     rozgrywka = null;
     zegar = null;
+    zatrzymajMuzyke();
     poprawianie = false;
     zapisz();
     rysuj();
@@ -402,8 +446,24 @@
     pamiec.zapisz('ustawienia', ustawienia);
   });
 
+  el('media').checked = ustawienia.media;
+  el('media').addEventListener('change', () => {
+    ustawienia.media = el('media').checked;
+    pamiec.zapisz('ustawienia', ustawienia);
+    rysujUstawienia();
+  });
+  el('pokaz-zrodla').addEventListener('click', () => {
+    el('lista-zrodel').replaceChildren(...window.PYTANIA_MEDIALNE.map((q) => {
+      const li = document.createElement('li');
+      li.textContent = q.o + ': ' + window.MEDIA[q.plik].zrodlo;
+      return li;
+    }));
+    el('okno-zrodel').showModal();
+  });
+  el('zamknij-zrodla').addEventListener('click', () => el('okno-zrodel').close());
+
   el('losuj').addEventListener('click', () => {
-    ustawienia.imiona = tasuj(czytajImiona());
+    ustawienia.imiona = window.Pula.tasuj(czytajImiona());
     pamiec.zapisz('ustawienia', ustawienia);
     rysuj();
   });

@@ -277,6 +277,7 @@
       zwyciezcy: s.zwyciezcy, oRekord: s.oRekord,
       doWyboru: s.krok === 'wybor' ? mozliwiDoWyboru(s) : [],
       pytanie: pytanieWidoczne && s.pytanie ? (s.krok === 'wynik' && w ? w.pytanie : s.pytanie.p) : null,
+      rodzaj: s.pytanie ? s.pytanie.typ || null : null,
       kategoria: pytanieWidoczne && s.pytanie ? s.pytanie.k : null,
       wynik: w && {
         rodzaj: w.rodzaj, gracz: w.gracz, punkty: w.punkty, odpada: w.odpada,

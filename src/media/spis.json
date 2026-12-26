@@ -1,0 +1,693 @@
+[
+ {
+  "typ": "obraz",
+  "plik": "g01.jpg",
+  "p": "Jak nazywa się ta budowla?",
+  "o": "Wieża Eiffla",
+  "zrodlo": "Tour Eiffel Wikimedia Commons.jpg, Benh LIEU SONG, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g02.jpg",
+  "p": "Jak nazywa się ta budowla?",
+  "o": "Koloseum",
+  "zrodlo": "Colosseo 2020.jpg, FeaturedPics, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g03.jpg",
+  "p": "Jak nazywa się ta budowla?",
+  "o": "Tadż Mahal",
+  "zrodlo": "Taj Mahal (Edited).jpeg, Yann; edited by Jim Carter, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g04.jpg",
+  "p": "W jakim mieście stoi ten gmach opery?",
+  "o": "Sydney",
+  "zrodlo": "Sydney Opera House Sails.jpg, No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g05.jpg",
+  "p": "Jak potocznie nazywa się ta wieża z zegarem?",
+  "o": "Big Ben (Elizabeth Tower)",
+  "zrodlo": "Elizabeth Tower, June 2022.jpg, Dave Bezaire, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower,_June_2022.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g06.jpg",
+  "p": "Jak nazywa się ten pomnik?",
+  "o": "Statua Wolności",
+  "zrodlo": "Statue of Liberty 7.jpg, Elcobbola, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_7.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g07.jpg",
+  "p": "Jak nazywa się to miasto Inków?",
+  "o": "Machu Picchu",
+  "zrodlo": "Machu Picchu, Peru.jpg, Pedro Szekely at https://www.flickr.com/photos/pedrosz/, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g08.jpg",
+  "p": "W jakim mieście stoi ta wieża?",
+  "o": "Piza",
+  "zrodlo": "The Leaning Tower of Pisa SB.jpeg, Saffron Blaze, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g09.jpg",
+  "p": "Jak nazywa się ten posąg w Gizie?",
+  "o": "Sfinks",
+  "zrodlo": "Great Sphinx of Giza - 20080716a.jpg, Taken by the uploader, w:es:Usuario:Barcex, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_-_20080716a.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g10.jpg",
+  "p": "Jak nazywa się ten bawarski zamek?",
+  "o": "Neuschwanstein",
+  "zrodlo": "Schloss Neuschwanstein 2013.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_2013.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g11.jpg",
+  "p": "Jak nazywa się ten kościół?",
+  "o": "Sagrada Família",
+  "zrodlo": "Sagrada Familia 8-12-21 (1).jpg, Canaan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_8-12-21_(1).jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g12.jpg",
+  "p": "Jak nazywa się ten most?",
+  "o": "Golden Gate",
+  "zrodlo": "GoldenGateBridge-001.jpg, Rich Niewiroski Jr., CC BY 2.5 (https://creativecommons.org/licenses/by/2.5)",
+  "adres": "https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g13.jpg",
+  "p": "Nad jakim miastem stoi ten posąg?",
+  "o": "Rio de Janeiro",
+  "zrodlo": "Christ the Redeemer - Cristo Redentor.jpg, Arne Müseler, CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g14.jpg",
+  "p": "Jak nazywa się ten kamienny krąg?",
+  "o": "Stonehenge",
+  "zrodlo": "Stonehenge2007 07 30.jpg, garethwiscombe, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g15.jpg",
+  "p": "W jakim starożytnym mieście wykuto w skale tę budowlę?",
+  "o": "Petra",
+  "zrodlo": "Al Khazneh Petra edit 2.jpg, Al_Khazneh_Petra.jpg: Graham Racher from London, UK derivative work: MrPanyGoff, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_Petra_edit_2.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g16.jpg",
+  "p": "Na jakiej wyspie stoją te posągi?",
+  "o": "Wyspa Wielkanocna (Rapa Nui)",
+  "zrodlo": "Moai Rano raraku.jpg, Aurbina, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Moai_Rano_raraku.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g17.jpg",
+  "p": "Jak nazywa się ta budowla?",
+  "o": "Brama Brandenburska",
+  "zrodlo": "Brandenburger Tor abends.jpg, Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g18.jpg",
+  "p": "Jak nazywa się ta świątynia?",
+  "o": "Hagia Sophia",
+  "zrodlo": "Hagia Sophia Mars 2013.jpg, Arild Vågen, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g19.jpg",
+  "p": "W jakim mieście stoi ten zamek?",
+  "o": "Malbork",
+  "zrodlo": "Panorama of Malbork Castle, part 4.jpg, DerHexer; derivate work: Carschten, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Panorama_of_Malbork_Castle,_part_4.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g20.jpg",
+  "p": "Jak nazywa się ta góra?",
+  "o": "Fudżi",
+  "zrodlo": "View of Mount Fuji from Ōwakudani 20211202.jpg, Suicasmo, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g21.jpg",
+  "p": "Jak nazywa się ten alpejski szczyt?",
+  "o": "Matterhorn",
+  "zrodlo": "Matterhorn from Domhütte - 2.jpg, Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domhütte_-_2.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g25.jpg",
+  "p": "Kto namalował ten obraz?",
+  "o": "Leonardo da Vinci („Mona Lisa”)",
+  "zrodlo": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg, Leonardo da Vinci, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g26.jpg",
+  "p": "Jaki tytuł nosi ten obraz?",
+  "o": "„Gwiaździsta noc”",
+  "zrodlo": "Van Gogh - Starry Night - Google Art Project.jpg, Vincent van Gogh, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g27.jpg",
+  "p": "Kto namalował ten obraz?",
+  "o": "Johannes Vermeer („Dziewczyna z perłą”)",
+  "zrodlo": "1665 Girl with a Pearl Earring.jpg, Johannes Vermeer, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g28.jpg",
+  "p": "Jaki tytuł nosi ten obraz?",
+  "o": "„Krzyk”",
+  "zrodlo": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg, Edvard Munch, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g29.jpg",
+  "p": "Jaki tytuł nosi ten obraz?",
+  "o": "„Narodziny Wenus”",
+  "zrodlo": "Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg, Sandro Botticelli, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g30.jpg",
+  "p": "Jaki tytuł nosi ten obraz?",
+  "o": "„Dama z gronostajem”",
+  "zrodlo": "Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg, Leonardo da Vinci, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g31.jpg",
+  "p": "Jak nazywa się nadworny błazen z tego obrazu?",
+  "o": "Stańczyk",
+  "zrodlo": "Jan Matejko, Stańczyk.jpg, Jan Matejko, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Stańczyk.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g32.jpg",
+  "p": "Jaką bitwę przedstawia ten obraz?",
+  "o": "Bitwę pod Grunwaldem",
+  "zrodlo": "Jan Matejko, Bitwa pod Grunwaldem.jpg, Jan Matejko, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g33.jpg",
+  "p": "Z jakiego kraju pochodził autor tej ryciny?",
+  "o": "Z Japonii (Hokusai, „Wielka fala w Kanagawie”)",
+  "zrodlo": "Tsunami by hokusai 19th century.jpg, Katsushika Hokusai, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g34.jpg",
+  "p": "Jaki tytuł nosi ten obraz?",
+  "o": "„Pocałunek”",
+  "zrodlo": "The Kiss - Gustav Klimt - Google Cultural Institute.jpg, Gustav Klimt, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g35.jpg",
+  "p": "Kto namalował te słoneczniki?",
+  "o": "Vincent van Gogh",
+  "zrodlo": "Vincent Willem van Gogh 127.jpg, Vincent van Gogh, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g36.jpg",
+  "p": "Kto namalował ten obraz?",
+  "o": "Claude Monet („Nenufary”)",
+  "zrodlo": "Claude Monet - Water Lilies - 1906, Ryerson.jpg, Claude Monet, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g37.jpg",
+  "p": "Jaką biblijną budowlę przedstawia ten obraz?",
+  "o": "Wieżę Babel",
+  "zrodlo": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg, Pieter Bruegel the Elder, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g38.jpg",
+  "p": "Kto namalował ten obraz?",
+  "o": "Diego Velázquez („Panny dworskie”)",
+  "zrodlo": "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg, Diego Velázquez, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Velázquez,_from_Prado_in_Google_Earth.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g39.jpg",
+  "p": "Kto namalował ten obraz?",
+  "o": "Rembrandt („Straż nocna”)",
+  "zrodlo": "The Night Watch - HD.jpg, Rembrandt, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_HD.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g40.jpg",
+  "p": "Kto jest na tym zdjęciu?",
+  "o": "Albert Einstein",
+  "zrodlo": "Albert Einstein Head.jpg, Photograph by Orren Jack Turner, Princeton, N.J. Modified with Photoshop by PM_Poon and later by Dan, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g41.jpg",
+  "p": "Kto jest na tym zdjęciu?",
+  "o": "Maria Skłodowska-Curie",
+  "zrodlo": "Marie Curie c. 1920s.jpg, Henri Manuel, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g42.jpg",
+  "p": "Kto jest na tym zdjęciu?",
+  "o": "Fryderyk Chopin",
+  "zrodlo": "Frederic Chopin photo.jpeg, Louis-Auguste Bisson, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g43.jpg",
+  "p": "Kto jest na tym portrecie?",
+  "o": "Mikołaj Kopernik",
+  "zrodlo": "Nikolaus Kopernikus.jpg, autor nieznany, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g44.jpg",
+  "p": "Kto jest na tym portrecie?",
+  "o": "Napoleon Bonaparte",
+  "zrodlo": "Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg, Jacques-Louis David, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g46.jpg",
+  "p": "Kto wcielił się w tę postać?",
+  "o": "Charlie Chaplin",
+  "zrodlo": "Charlie Chaplin.jpg, P.D Jankens, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g47.jpg",
+  "p": "Który prezydent USA jest na tym zdjęciu?",
+  "o": "Abraham Lincoln",
+  "zrodlo": "Abraham Lincoln O-77 matte collodion print.jpg, Alexander Gardner, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g49.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Panda czerwona (mała)",
+  "zrodlo": "Red Panda (24986761703).jpg, Mathias Appel, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g50.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Panda wielka",
+  "zrodlo": "Giant Panda 2004-03-2.jpg, Jeff Kubina, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g51.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Dziobak",
+  "zrodlo": "Wild Platypus 4.jpg, Klaus, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Wild_Platypus_4.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g52.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Okapi",
+  "zrodlo": "Okapi2.jpg, Raul654, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Okapi2.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g53.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Kapibara",
+  "zrodlo": "Capybara (Hydrochoerus hydrochaeris).jpg, Charles J. Sharp, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Capybara_(Hydrochoerus_hydrochaeris).jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g54.jpg",
+  "p": "Jak nazywa się ten ptak?",
+  "o": "Dudek",
+  "zrodlo": "Upupa epops (Ramat Gan)002.jpg, MathKnight and Zachi Evenor, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Upupa_epops_(Ramat_Gan)002.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g56.jpg",
+  "p": "Jak nazywa się ten ptak?",
+  "o": "Maskonur",
+  "zrodlo": "Puffin (Fratercula arctica).jpg, Charles J. Sharp, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g57.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Aksolotl",
+  "zrodlo": "AxolotlBE.jpg, th1098, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:AxolotlBE.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g58.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Surykatka",
+  "zrodlo": "Suricata.suricatta.6861.jpg, Olaf Leillinger, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Suricata.suricatta.6861.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g59.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Koala",
+  "zrodlo": "Koala climbing tree.jpg, Diliff, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g60.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Ryś",
+  "zrodlo": "Lynx lynx poing.jpg, Bernard Landgraf (User:Baerni), CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g61.jpg",
+  "p": "Jak nazywają się te zwierzęta?",
+  "o": "Hipopotamy",
+  "zrodlo": "Hippo pod edit.jpg, Paul Maritz, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Hippo_pod_edit.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g62.jpg",
+  "p": "Jak nazywa się ten ptak?",
+  "o": "Emu",
+  "zrodlo": "Emu.jpg, Hi†man, CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Emu.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g63.jpg",
+  "p": "Jak nazywa się to zwierzę?",
+  "o": "Jeż",
+  "zrodlo": "Erinaceus europaeus LC0119.jpg, Jörg Hempel, CC BY-SA 2.0 de (https://creativecommons.org/licenses/by-sa/2.0/de/deed.en)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g64.jpg",
+  "p": "Jak nazywa się ten gatunek papugi?",
+  "o": "Ara (ararauna)",
+  "zrodlo": "Ara ararauna Luc Viatour.jpg, Luc Viatour, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)",
+  "adres": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g65.jpg",
+  "p": "Jak nazywa się ta planeta?",
+  "o": "Saturn",
+  "zrodlo": "Saturn during Equinox.jpg, NASA / JPL / Space Science Institute, Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g66.jpg",
+  "p": "Jak nazywa się ta planeta?",
+  "o": "Jowisz",
+  "zrodlo": "Jupiter and its shrunken Great Red Spot.jpg, NASA, ESA, and A. Simon (Goddard Space Flight Center), Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Jupiter_and_its_shrunken_Great_Red_Spot.jpg"
+ },
+ {
+  "typ": "obraz",
+  "plik": "g67.jpg",
+  "p": "Jaki kosmiczny teleskop zrobił to zdjęcie w 2014 roku?",
+  "o": "Teleskop Hubble’a",
+  "zrodlo": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg, NASA, ESA, and the Hubble Heritage Team (STScI/AURA), Public domain",
+  "adres": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m01.mp3",
+  "p": "Kto skomponował tę melodię?",
+  "o": "Ludwig van Beethoven („Oda do radości”)",
+  "zrodlo": "Oda do radości, Ludwig van Beethoven. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m02.mp3",
+  "p": "Jaki tytuł nosi ten utwór Beethovena?",
+  "o": "„Dla Elizy”",
+  "zrodlo": "Dla Elizy, Ludwig van Beethoven. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m03.mp3",
+  "p": "Która to symfonia Beethovena?",
+  "o": "Piąta",
+  "zrodlo": "V symfonia, początek, Ludwig van Beethoven. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m04.mp3",
+  "p": "Jaki tytuł nosi ta kolęda?",
+  "o": "„Cicha noc”",
+  "zrodlo": "Cicha noc, Franz Xaver Gruber. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m05.mp3",
+  "p": "Jaki tytuł nosi ta świąteczna piosenka?",
+  "o": "„Jingle Bells” („Pada śnieg”)",
+  "zrodlo": "Jingle Bells, James Lord Pierpont. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m06.mp3",
+  "p": "Z jakiej okazji śpiewa się tę melodię?",
+  "o": "Z okazji urodzin („Happy Birthday”)",
+  "zrodlo": "Happy Birthday to You, Patty i Mildred Hill. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m07.mp3",
+  "p": "Jaki tytuł nosi ta piosenka śpiewana w kanonie?",
+  "o": "„Panie Janie”",
+  "zrodlo": "Panie Janie (Frère Jacques), melodia ludowa. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m08.mp3",
+  "p": "Jaki tytuł nosi ta piosenka dla dzieci?",
+  "o": "„Wlazł kotek na płotek”",
+  "zrodlo": "Wlazł kotek na płotek, melodia ludowa. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m09.mp3",
+  "p": "Kto skomponował ten utwór?",
+  "o": "Wolfgang Amadeusz Mozart („Eine kleine Nachtmusik”)",
+  "zrodlo": "Eine kleine Nachtmusik, Wolfgang Amadeusz Mozart. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m10.mp3",
+  "p": "Kto skomponował ten „turecki” utwór?",
+  "o": "Wolfgang Amadeusz Mozart („Marsz turecki”)",
+  "zrodlo": "Rondo alla turca, Wolfgang Amadeusz Mozart. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m11.mp3",
+  "p": "Jaki tytuł nosi ten utwór Griega?",
+  "o": "„W grocie Króla Gór”",
+  "zrodlo": "W grocie Króla Gór, Edvard Grieg. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m12.mp3",
+  "p": "O jakim szwajcarskim łuczniku opowiada opera z tą uwerturą?",
+  "o": "O Wilhelmie Tellu",
+  "zrodlo": "Uwertura do „Wilhelma Tella”, galop, Gioachino Rossini. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m13.mp3",
+  "p": "Z jakiej opery pochodzi ta aria torreadora?",
+  "o": "Z „Carmen”",
+  "zrodlo": "Pieśń torreadora z „Carmen”, Georges Bizet. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m14.mp3",
+  "p": "Jaki francuski taniec kojarzy się z tą melodią Offenbacha?",
+  "o": "Kankan",
+  "zrodlo": "Galop z „Orfeusza w piekle”, Jacques Offenbach. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m15.mp3",
+  "p": "Kto jest uznawany za kompozytora tej toccaty?",
+  "o": "Jan Sebastian Bach",
+  "zrodlo": "Toccata d-moll, Jan Sebastian Bach. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m16.mp3",
+  "p": "Podczas jakiej uroczystości gra się ten marsz?",
+  "o": "Podczas ślubu („Marsz weselny” Wagnera)",
+  "zrodlo": "Chór weselny z „Lohengrina”, Richard Wagner. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m17.mp3",
+  "p": "Jaką porę roku opisuje ten koncert Vivaldiego?",
+  "o": "Wiosnę",
+  "zrodlo": "„Wiosna” z „Czterech pór roku”, Antonio Vivaldi. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m18.mp3",
+  "p": "Z jakiego baletu Czajkowskiego pochodzi ten temat?",
+  "o": "„Jezioro łabędzie”",
+  "zrodlo": "Temat z „Jeziora łabędziego”, Piotr Czajkowski. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m19.mp3",
+  "p": "Kto skomponował tę arię z „Rigoletta”?",
+  "o": "Giuseppe Verdi („La donna è mobile”)",
+  "zrodlo": "La donna è mobile, Giuseppe Verdi. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m20.mp3",
+  "p": "Jaki tytuł nosi ten standard z Nowego Orleanu?",
+  "o": "„When the Saints Go Marching In”",
+  "zrodlo": "When the Saints Go Marching In, melodia tradycyjna. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m21.mp3",
+  "p": "Z jakiego filmu z 1973 roku o oszustach znana jest ta melodia?",
+  "o": "„Żądło”",
+  "zrodlo": "The Entertainer, Scott Joplin. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m22.mp3",
+  "p": "Kto skomponował ten słynny kanon?",
+  "o": "Johann Pachelbel",
+  "zrodlo": "Kanon D-dur, Johann Pachelbel. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m23.mp3",
+  "p": "Jaką porę dnia przedstawia ten utwór Griega?",
+  "o": "Poranek",
+  "zrodlo": "Poranek z „Peer Gynta”, Edvard Grieg. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m24.mp3",
+  "p": "Kto skomponował ten marsz żałobny?",
+  "o": "Fryderyk Chopin",
+  "zrodlo": "Marsz żałobny z sonaty b-moll, Fryderyk Chopin. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m25.mp3",
+  "p": "Hymn jakiego państwa słyszysz?",
+  "o": "Wielkiej Brytanii",
+  "zrodlo": "God Save the King, autor nieznany. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m26.mp3",
+  "p": "Hymn jakiego państwa słyszysz?",
+  "o": "Stanów Zjednoczonych",
+  "zrodlo": "The Star-Spangled Banner, John Stafford Smith. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m27.mp3",
+  "p": "Hymn jakiego państwa słyszysz?",
+  "o": "Niemiec",
+  "zrodlo": "Pieśń Niemców, Joseph Haydn. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m28.mp3",
+  "p": "Kto skomponował tę kołysankę?",
+  "o": "Johannes Brahms",
+  "zrodlo": "Kołysanka, Johannes Brahms. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ },
+ {
+  "typ": "muzyka",
+  "plik": "m29.mp3",
+  "p": "Lot jakiego owada opisuje ta muzyka?",
+  "o": "Trzmiela",
+  "zrodlo": "Lot trzmiela, Nikołaj Rimski-Korsakow. Wykonanie syntezowane na potrzeby gry, brzmienia FluidR3 (Frank Wen, licencja MIT)"
+ }
+]
